@@ -1,0 +1,55 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/background">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:background="@color/primary" android:padding="14dp">
+        <Button android:id="@+id/drawerButton" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="☰" android:textColor="@color/white"
+            android:backgroundTint="@color/primary_dark"/>
+        <TextView android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="IDC Lab Manager" android:textColor="@color/white"
+            android:textSize="20sp" android:textStyle="bold" android:paddingStart="10dp"/>
+        <Button android:id="@+id/profileButton" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="Profile" android:backgroundTint="@color/accent"/>
+    </LinearLayout>
+    <LinearLayout android:id="@+id/drawerPanel" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:orientation="vertical"
+        android:visibility="gone" android:padding="8dp" android:background="#E5EDF6">
+        <Button android:id="@+id/navHome" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Dashboard"/>
+        <Button android:id="@+id/navEquipment" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Equipment"/>
+        <Button android:id="@+id/navBooking" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Lab Bookings"/>
+        <Button android:id="@+id/navAttendance" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Attendance"/>
+        <Button android:id="@+id/navBrowser" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Mini Browser"/>
+        <Button android:id="@+id/navLogout" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Logout"/>
+    </LinearLayout>
+    <TextView android:id="@+id/greeting" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="Welcome" android:textColor="@color/text"
+        android:textSize="22sp" android:textStyle="bold" android:padding="18dp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:padding="6dp">
+        <Button android:id="@+id/tabEquipment" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Equipment" android:textSize="11sp"/>
+        <Button android:id="@+id/tabBookings" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Bookings" android:textSize="11sp"/>
+        <Button android:id="@+id/tabAttendance" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:text="Attendance" android:textSize="11sp"/>
+    </LinearLayout>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="LAB SERVICES" android:textColor="@color/muted" android:textStyle="bold"
+        android:paddingStart="18dp"/>
+    <GridLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:columnCount="2" android:padding="10dp" android:useDefaultMargins="true">
+        <Button android:id="@+id/equipment" android:layout_width="155dp" android:layout_height="105dp"
+            android:text="🔬&#10;Equipment" android:backgroundTint="@color/primary"/>
+        <Button android:id="@+id/bookings" android:layout_width="155dp" android:layout_height="105dp"
+            android:text="📅&#10;Bookings" android:backgroundTint="@color/primary"/>
+        <Button android:id="@+id/attendance" android:layout_width="155dp" android:layout_height="105dp"
+            android:text="📋&#10;Attendance" android:backgroundTint="@color/primary"/>
+        <Button android:id="@+id/announcements" android:layout_width="155dp" android:layout_height="105dp"
+            android:text="🔔&#10;Notices" android:backgroundTint="@color/primary"/>
+    </GridLayout>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Quick access • Lab resources • Student services"
+        android:textColor="@color/muted" android:gravity="center" android:padding="12dp"/>
+</LinearLayout>
